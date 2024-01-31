@@ -1,1 +1,1 @@
-Welcome to the express-openapi-validator wiki!
+🦋 express-openapi-validator official [documentation](https://cdimascio.github.io/express-openapi-validator-documentation)
